@@ -3,11 +3,11 @@
 # release folder exactly as the release built it, and links its launcher into bin; a formula would rewrite the
 # install name of libpython and sign it again, which changes a file the release may have signed.
 cask "stlabs" do
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     on_arm do
-      sha256 "9f850599072ee1b7b0727732f3282d135d1e14c6ab98c9f0df12dbec7ee4137c"
+      sha256 "8228ea22a8b3b0d6961fc080c75329f80516e957e1babf39d916f6efe947c302"
 
       url "https://github.com/Standard-Template-Labs/cli/releases/download/v#{version}/stlabs-#{version}-darwin-arm64.tar.gz"
     end
@@ -16,7 +16,7 @@ cask "stlabs" do
   end
   on_linux do
     on_intel do
-      sha256 "0006d2a490fe91a45282116e858919ede7827e097d0d83aa53cdd9c38061dcd8"
+      sha256 "e141f006fdb939e30b6e226b6d8f21e6330e56775866b051a08cf3e79461ba31"
 
       url "https://github.com/Standard-Template-Labs/cli/releases/download/v#{version}/stlabs-#{version}-linux-x86_64.tar.gz"
     end
